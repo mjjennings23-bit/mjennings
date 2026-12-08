@@ -97,3 +97,17 @@ div {
 div > label {
 	display: block;
 }
+
+#countdown {
+    background-color: #1F801D;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    margin: 20px auto;
+    max-width: 600px;
+    border-radius: 10px;
+}
+
+#timer {
+    font-size: 28px;
+}

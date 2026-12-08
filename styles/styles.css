@@ -111,3 +111,11 @@ div > label {
 #timer {
     font-size: 28px;
 }
+
+#map {
+    width: 100%;
+    max-width: 800px;
+    height: 400px;
+    border: 2px solid #555;
+    margin: 20px auto;
+}
